@@ -51,6 +51,54 @@
 >
 > Applications
 
+### [Lecture 7](./Lectures/Lecture7.pptx)
+
+> Generative Adversarial Networks
+>
+> Cycle-consistent Generative Adversarial Networks
+
+### [Lecture 8](./Lectures/Lecture8.pptx)
+
+> Object Localization
+>
+> Object Detection
+>
+> Faster R-CNN
+>
+> YOLO
+
+### [Lecture 9](./Lectures/Lecture9.pptx)
+
+> Curriculum Learning
+>
+> Object Localization and Detection
+>
+> Image Generation
+
+### [Lecture 10](./Lectures/Lecture10.pptx)
+
+> Distributional Semantics
+>
+> Word Embeddings
+>
+> Skip-gram Model
+>
+> Continuous Bag-of-Words Model
+
+### [Lecture 11](./Lectures/Lecture11.pptx)
+
+> Lessons Learned from Word Embeddings
+>
+> Document Embeddings
+
+### [Lecture 12](./Lectures/Lecture12.pptx)
+
+> Multi-Head Self-Attention
+>
+> Language Transformers
+>
+> Vision Transformers
+
 # Labs 
 
 ### [Lab1](./Labs/Lab1.zip)
@@ -74,3 +122,27 @@
 > Transfer Learning
 >
 > If possible, please download in advance the Caltech 101 dataset from this [url](https://data.caltech.edu/records/mzrjq-6wc02)
+>
+> [Solution](./Labs/Lab3-Solution.zip)
+
+### [Lab4](./Labs/Lab4.zip)
+
+> Long Short-Term Memory networks (LSTM)
+>
+> [Solution](./Labs/Lab4-Solution.zip)
+
+### [Lab5](./Labs/Lab5.zip)
+
+> Autoencoders and Variational Autoencoders
+>
+> [Solution](./Labs/Lab5-Solution.zip)
+
+### [Lab6](./Labs/Lab6.zip)
+
+> Generative Adversarial Networks
+>
+> [Solution](./Labs/Lab6-Solution.zip)
+
+### [Lab7](./Labs/Lab7.zip)
+
+> Language Transformers
